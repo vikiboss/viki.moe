@@ -1,0 +1,45 @@
+---
+import '@fontsource/bangers/400.css'
+import '../styles/global.css'
+
+interface Props {
+  title?: string
+}
+
+const { title = 'Viki - 个人网站' } = Astro.props
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <meta name="description" content="个人网站 - 展示博客文章和项目作品" />
+    <meta name="keywords" content="个人网站,作品集,博客,项目展示" />
+    <meta name="author" content="Viki" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0f0f0f" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="canonical" href="https://viki.moe" />
+
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content="个人网站 - 展示博客文章和项目作品" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://viki.moe" />
+    <meta property="og:image" content="https://blog.viki.moe/avatar.png" />
+    <meta property="og:image:width" content="640" />
+    <meta property="og:image:height" content="640" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="Viki" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content="个人网站 - 展示博客文章和项目作品" />
+    <meta name="twitter:image" content="https://blog.viki.moe/avatar.png" />
+    <link rel="preconnect" href="https://blog.viki.moe" />
+  </head>
+  <body class="min-h-screen bg-paper font-sans text-ink antialiased">
+    <slot />
+  </body>
+</html>
