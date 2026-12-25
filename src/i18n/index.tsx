@@ -3,7 +3,7 @@ import { STORAGE_KEYS } from '../constants'
 import type { Language } from '../types'
 
 const zh = {
-  htmlTitle: 'Viki - 个人网站',
+  htmlTitle: 'Viki 的小站 · 代码与生活',
   blog: '博客',
   projects: '项目',
   chinese: '中文',
@@ -21,7 +21,7 @@ const zh = {
   personalMotto: '大道至简。',
 
   notFoundTitle: '404',
-  notFoundHtmlTitle: '404 - Viki - 个人网站',
+  notFoundHtmlTitle: '404 - Viki 的小站',
   notFoundMessage: '页面未找到',
   backToHome: '返回首页',
 
@@ -72,7 +72,7 @@ const zh = {
 export type TranslationKey = keyof typeof zh
 
 const en: Record<TranslationKey, string> = {
-  htmlTitle: 'Viki - Personal Website',
+  htmlTitle: "Viki's Corner · Code & Life",
   blog: 'Blog',
   projects: 'Projects',
   chinese: 'Chinese',
@@ -90,7 +90,7 @@ const en: Record<TranslationKey, string> = {
   personalMotto: 'Less is more.',
 
   notFoundTitle: '404',
-  notFoundHtmlTitle: '404 - Viki - Personal Website',
+  notFoundHtmlTitle: "404 - Viki's Corner",
   notFoundMessage: 'Page Not Found',
   backToHome: 'Back to Home',
 
