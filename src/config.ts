@@ -23,13 +23,13 @@ export interface Project {
 export const featuredProject: Project = {
   name: '60s',
   url: 'https://github.com/vikiboss/60s',
-  stars: '5.8k+',
+  stars: '6.0k+',
   categoryKey: 'comicCatService',
 }
 
 export const featuredProjects: Project[] = [
   featuredProject,
-  { name: 'R2 Web', url: 'https://github.com/vikiboss/r2-web', stars: '480+', categoryKey: 'comicCatApp' },
+  { name: 'R2 Web', url: 'https://github.com/vikiboss/r2-web', stars: '510+', categoryKey: 'comicCatApp' },
   { name: '@shined/react-use', url: 'https://github.com/sheinsight/react-use', stars: '60+', categoryKey: 'comicCatLibrary' },
   { name: 'mioki', url: 'https://github.com/vikiboss/mioki', stars: '20+', categoryKey: 'comicCatLibrary' },
   { name: '@shined/reactive', url: 'https://github.com/sheinsight/reactive', stars: '20+', categoryKey: 'comicCatLibrary' },
