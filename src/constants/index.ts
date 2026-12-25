@@ -4,14 +4,10 @@ export const SITE_CONFIG = {
   email: 'hi@viki.moe',
   github: 'https://github.com/vikiboss',
   blog: 'https://blog.viki.moe',
+  rss: 'https://blog.viki.moe/rss',
+  projects: 'https://github.com/vikiboss?tab=repositories&q=&type=source&language=&sort=stargazers',
 } as const
 
 export const STORAGE_KEYS = {
-  theme: 'theme',
   language: 'language',
-} as const
-
-export const EXTERNAL_LINKS = {
-  blog: 'https://blog.viki.moe',
-  projects: 'https://github.com/vikiboss?tab=repositories&q=&type=source&language=&sort=stargazers',
 } as const

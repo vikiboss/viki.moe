@@ -1,13 +1,8 @@
-import type { translations } from '../i18n'
-
 export interface SocialLink {
-  name: keyof (typeof translations)['zh']
+  name: 'github' | 'email' | 'rss'
   url: string
   account: string
   icon: string
-  hoverColor: string
 }
 
-
-export type Theme = 'light' | 'dark' | 'system'
 export type Language = 'zh' | 'en'
