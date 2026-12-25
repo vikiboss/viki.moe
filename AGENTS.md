@@ -42,7 +42,7 @@ src/
 - **单色原则**：界面只用黑白灰（`ink`、`paper`、`mist`、`graphite`、`ash` 与 white/black），头像 `siteConfig.avatarUrl` 是唯一彩色元素。
 - **零圆角**：不要使用任何 `rounded-*` 类或圆角 CSS。
 - **漫画版面**：分镜式拼贴，不退回常规居中文档流。面板用 3px 墨线边框 + 硬阴影 `shadow-comic-sm / shadow-comic / shadow-comic-lg`（定义于 `src/styles/global.css`），配合轻微旋转、黑底反白面板与错位层级。
-- **工具类**：`.halftone`、`.halftone-light`（网点）、`.speedlines`（速度线）、`.burst`（爆炸贴纸 clip-path）；展示字使用 `font-display`（Bangers，仅用于 VIKI、60s、404、装饰标签等，中文标题在 zh 下用 `font-black`）。
+- **工具类**：`.halftone`、`.halftone-light`（网点）、`.speedlines`（速度线）、`.burst`（爆炸贴纸 clip-path）；展示字使用 `font-display`（Bangers，仅用于 60s、404、CONTENTS、装饰标签等，它没有真正的小写字形，人名 `Viki` 用 `font-black` 保持大小写；中文标题在 zh 下用 `font-black`）。
 - **无主题切换**：不要恢复深色模式或大号分段开关，仅保留 `lang-switch.tsx` 的小尺寸语言切换。
 - **图标**：`@iconify/tailwind4`，类名形如 `icon-[ri--github-fill]`（集合与图标名用双连字符），依赖 `@iconify-json/{ri,mdi,ph}`。图标类名必须写成完整字面量，Tailwind 才能扫描生成。
 - **交互与可访问性**：文本链接配对应图标（外链用 `arrow-right-up-line`），按钮需有清晰按钮样式，不使用 emoji 按钮；外链加 `target="_blank" rel="noopener noreferrer"`；根容器 `overflow-x-clip` 防止旋转/阴影造成横向滚动；保留 `prefers-reduced-motion` 处理。

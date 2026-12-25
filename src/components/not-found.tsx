@@ -14,8 +14,8 @@ function NotFoundContent() {
       </div>
 
       <header className="relative z-20 mx-auto flex w-full max-w-[1360px] items-center justify-between gap-3 px-4 pb-2 pt-4 sm:px-8 sm:pt-6">
-        <span className="border-2 border-ink bg-white px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.16em] shadow-comic-sm -rotate-1">
-          VIKI.MOE
+        <span className="border-2 border-ink bg-white px-2.5 py-1 font-mono text-[11px] font-bold tracking-[0.06em] shadow-comic-sm -rotate-1">
+          Viki.moe
         </span>
         <LangSwitch />
       </header>

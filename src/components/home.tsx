@@ -107,9 +107,9 @@ function Hero() {
           <div className="min-w-0">
             <h1
               id="hero-title"
-              className="font-display text-[clamp(4.5rem,11vw,8.5rem)] leading-[0.82] tracking-[0.04em] [text-shadow:5px_5px_0_#c7c7c4]"
+              className="font-black text-[clamp(4.5rem,11vw,8.5rem)] leading-[0.86] tracking-[-0.04em] [text-shadow:5px_5px_0_#c7c7c4]"
             >
-              VIKI
+              {t('personalName')}
             </h1>
             <p className="mt-3 inline-block border-[3px] border-ink bg-ink px-2.5 py-1 text-sm font-bold tracking-wide text-white">
               {t('personalTitle')}
@@ -518,15 +518,15 @@ function HomeContent() {
 
       <span
         aria-hidden="true"
-        className="pointer-events-none fixed left-3 top-1/2 hidden -translate-y-1/2 rotate-180 font-mono text-[10px] font-bold uppercase tracking-[0.35em] text-graphite [writing-mode:vertical-rl] 2xl:block"
+        className="pointer-events-none fixed left-3 top-1/2 hidden -translate-y-1/2 rotate-180 font-mono text-[10px] font-bold tracking-[0.3em] text-graphite [writing-mode:vertical-rl] 2xl:block"
       >
-        VIKI.MOE — ISSUE 01 — PERSONAL SITE
+        Viki.moe — Issue 01 — Personal Site
       </span>
 
       <header className="relative z-20 mx-auto flex w-full max-w-[1360px] items-center justify-between gap-3 px-4 pb-2 pt-4 sm:px-8 sm:pt-6">
         <div className="flex items-center gap-2">
-          <span className="border-2 border-ink bg-white px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.16em] shadow-comic-sm -rotate-1">
-            VIKI.MOE
+          <span className="border-2 border-ink bg-white px-2.5 py-1 font-mono text-[11px] font-bold tracking-[0.06em] shadow-comic-sm -rotate-1">
+            Viki.moe
           </span>
           <span className="hidden border-2 border-ink bg-mist px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.16em] sm:inline-block">
             {t('comicIssue')}
@@ -550,8 +550,8 @@ function HomeContent() {
         <ContactSection />
       </main>
 
-      <footer className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-2 px-4 pb-8 pt-10 font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-graphite sm:flex-row sm:items-center sm:justify-between sm:px-8">
-        <span>© 2019–2026 VIKI</span>
+      <footer className="relative z-10 mx-auto flex w-full max-w-[1360px] flex-col gap-2 px-4 pb-8 pt-10 font-mono text-[10px] font-bold tracking-[0.1em] text-graphite sm:flex-row sm:items-center sm:justify-between sm:px-8">
+        <span>© 2019–2026 Viki</span>
         <span className="flex items-center gap-2">
           <span aria-hidden="true" className="icon-[ri--newspaper-line] size-3.5" />
           {t('comicIssue')} / PAGE 01
