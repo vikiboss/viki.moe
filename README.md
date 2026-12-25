@@ -1,12 +1,12 @@
 # viki.moe
 
-Viki 的个人主页 —— 黑白漫画风个人站。全站黑白灰、零圆角，只有头像保留彩色；用分镜拼贴取代常规文档流。
+Viki 的个人主页 —— 黑白印刷风个人站。全站黑白灰、零圆角，只有头像保留彩色；以克制的分镜拼贴与纸张颗粒质感呈现，内容区最大宽度 1080px。
 
 ## 特性
 
 - **Astro 7 + React 19**：静态输出，交互组件按岛水合
 - **Tailwind CSS 4**：自定义 `ink / paper / mist / graphite / ash` 色板与硬阴影 token
-- **漫画式版面**：粗墨线面板、硬投影、网点、速度线、爆炸贴纸、微倾分镜，全部方角
+- **印刷式版面**：3px 墨线面板、硬投影、低透明度网点、集中线与全页纸张颗粒，错落分格与轻微倾斜，全部方角
 - **首页内容**：封面 → 自述（角色档案）→ 生活（玩家 / 铲屎官 / 在路上 / 耳机常驻）→ 精选开源项目 → 联系方式；多处入口通往 [博客](https://blog.viki.moe) 与 [GitHub](https://github.com/vikiboss)
 - **中英双语**：右上角小尺寸语言切换，记忆偏好并同步更新 `<html lang>`、标题与 OG / Twitter 元信息
 - **细节**：自定义 404、错误边界、SEO 元信息、`prefers-reduced-motion` 支持
@@ -51,9 +51,9 @@ pnpm exec cf deploy --dry-run  # 只构建和校验，不上传
 src/
 ├── pages/            # index.astro / 404.astro
 ├── layouts/Layout.astro  # HTML head、SEO、全局样式与字体
-├── styles/global.css     # Tailwind 入口、主题 token、网点/速度线/爆炸贴纸工具类
+├── styles/global.css     # Tailwind 入口、主题 token、网点/集中线/纸张颗粒工具类
 ├── components/
-│   ├── home.tsx          # 首页漫画版面（Hero / 目录 / 博客 / 自述 / 生活 / 项目 / 联系）
+│   ├── home.tsx          # 首页版面（Hero / 目录 / 博客 / 自述 / 生活 / 项目 / 联系）
 │   ├── lang-switch.tsx   # 小尺寸中英切换
 │   ├── not-found.tsx     # 404 页
 │   ├── error-boundary.tsx

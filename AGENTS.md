@@ -25,9 +25,9 @@ viki.moe 个人主页：Astro 7 静态站点 + React 19 岛 + Tailwind CSS 4，�
 src/
 ├── pages/index.astro, 404.astro
 ├── layouts/Layout.astro      # head / SEO / 字体 / 全局样式
-├── styles/global.css         # Tailwind 入口、主题 token、漫画工具类
+├── styles/global.css         # Tailwind 入口、主题 token、网点/纸张颗粒工具类
 ├── components/
-│   ├── home.tsx              # 首页全部漫画版块
+│   ├── home.tsx              # 首页全部版块
 │   ├── lang-switch.tsx       # 唯一设置控件：小尺寸中英切换
 │   ├── not-found.tsx         # 404
 │   └── error-boundary.tsx, error-fallback.tsx
@@ -41,11 +41,11 @@ src/
 
 - **单色原则**：界面只用黑白灰（`ink`、`paper`、`mist`、`graphite`、`ash` 与 white/black），头像 `siteConfig.avatarUrl` 是唯一彩色元素。
 - **零圆角**：不要使用任何 `rounded-*` 类或圆角 CSS。
-- **漫画版面**：分镜式拼贴，不退回常规居中文档流。面板用 3px 墨线边框 + 硬阴影 `shadow-comic-sm / shadow-comic / shadow-comic-lg`（定义于 `src/styles/global.css`），配合轻微旋转、黑底反白面板与错位层级。
-- **工具类**：`.halftone`、`.halftone-light`（网点）、`.speedlines`（速度线）、`.burst`（爆炸贴纸 clip-path）；展示字使用 `font-display`（Bangers，仅用于 60s、404、CONTENTS、装饰标签等，它没有真正的小写字形，人名 `Viki` 用 `font-black` 保持大小写；中文标题在 zh 下用 `font-black`）。
+- **印刷质感**：分镜式拼贴，内容最大宽度 `1080px`，不退回常规居中文档流。面板用 3px 墨线边框 + 硬阴影 `shadow-comic-sm / shadow-comic / shadow-comic-lg`（2px / 5px / 8px，定义于 `src/styles/global.css`），黑底反白面板与错位层级；允许 ±0.5deg 的面板/卡片轻微倾斜、错落与压边叠层，避免整齐一致的卡片网格，但不要浮夸。
+- **工具类**：`.halftone`、`.halftone-light`（低透明度网点点缀）、`.paper-grain`（全页纸张颗粒，固定悬浮叠层）、`.focus-lines`（头像周围的集中线）；展示字使用 `font-display`（Bangers，用于章节大号数字、60s、404、CONTENTS、Hi! 气泡等，它没有真正的小写字形，人名 `Viki` 用 `font-black` 保持大小写；中文标题在 zh 下用 `font-black`）。
 - **无主题切换**：不要恢复深色模式或大号分段开关，仅保留 `lang-switch.tsx` 的小尺寸语言切换。
 - **图标**：`@iconify/tailwind4`，类名形如 `icon-[ri--github-fill]`（集合与图标名用双连字符），依赖 `@iconify-json/{ri,mdi,ph}`。图标类名必须写成完整字面量，Tailwind 才能扫描生成。
-- **交互与可访问性**：文本链接配对应图标（外链用 `arrow-right-up-line`），按钮需有清晰按钮样式，不使用 emoji 按钮；外链加 `target="_blank" rel="noopener noreferrer"`；根容器 `overflow-x-clip` 防止旋转/阴影造成横向滚动；保留 `prefers-reduced-motion` 处理。
+- **交互与可访问性**：文本链接配对应图标（外链用 `arrow-right-up-line`），按钮需有清晰按钮样式，不使用 emoji 按钮；外链加 `target="_blank" rel="noopener noreferrer"`；根容器 `overflow-x-clip` 防止阴影和网点造成横向滚动；保留 `prefers-reduced-motion` 处理。
 
 ## 国际化与数据
 
