@@ -29,6 +29,7 @@ const zh = {
   email: '邮箱',
   rss: 'RSS 订阅',
 
+  coverAlt: '三只猫坐在屋顶，眺望成都的天际线与远山。',
   comicIssue: '第 01 期',
   comicContents: '目录',
   comicHello: '你好，我是 Viki，一个热爱生活的技术控。',
@@ -98,6 +99,7 @@ const en: Record<TranslationKey, string> = {
   email: 'Email',
   rss: 'RSS Feed',
 
+  coverAlt: 'Three cats on a rooftop overlooking Chengdu and the mountains.',
   comicIssue: 'ISSUE 01',
   comicContents: 'Contents',
   comicHello: "Hi, I'm Viki — a tech lover who enjoys life.",

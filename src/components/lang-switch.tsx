@@ -22,7 +22,7 @@ export function LangSwitch() {
           onClick={() => setLang(option.value)}
           aria-pressed={lang === option.value}
           aria-label={t(option.ariaKey)}
-          className={`px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.06em] transition-colors duration-150 ${
+          className={`cursor-pointer px-2.5 py-1.5 font-mono text-[11px] font-bold uppercase tracking-[0.06em] transition-colors duration-150 ${
             lang === option.value ? 'bg-ink text-white' : 'text-ink hover:bg-mist'
           }`}
         >

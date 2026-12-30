@@ -2,7 +2,7 @@ import { SITE_CONFIG } from './constants'
 import type { SocialLink } from './types'
 
 export const siteConfig = {
-  avatarUrl: 'https://blog.viki.moe/avatar.png',
+  avatarUrl: '/avatar.png',
 }
 
 export const socialLinks: SocialLink[] = [

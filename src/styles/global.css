@@ -1,8 +1,8 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 @plugin "@iconify/tailwind4";
 
 @theme {
-  --font-display: "Bangers", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-display: 'Bangers', 'PingFang SC', 'Microsoft YaHei', sans-serif;
   --color-ink: #0f0f0f;
   --color-paper: #f1f1ef;
   --color-mist: #e5e5e1;
@@ -19,7 +19,7 @@
   }
 
   :focus-visible {
-    outline: 3px solid currentColor;
+    outline: 3px solid var(--color-ink);
     outline-offset: 3px;
   }
 
@@ -39,12 +39,6 @@
   background-size: 7px 7px;
 }
 
-.focus-lines {
-  background-image: repeating-conic-gradient(#0f0f0f 0deg 0.5deg, transparent 0.5deg 5.5deg);
-  mask-image: radial-gradient(circle, transparent 34%, #000 42%, transparent 72%);
-  -webkit-mask-image: radial-gradient(circle, transparent 34%, #000 42%, transparent 72%);
-}
-
 .paper-grain {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   background-size: 140px 140px;
@@ -60,5 +54,151 @@
   ::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+  }
+}
+
+@layer components {
+  .masthead {
+    @apply flex flex-wrap items-center justify-between gap-3 pt-6 pb-5 sm:py-8;
+  }
+
+  .cover {
+    @apply relative isolate overflow-hidden border-[3px] border-ink bg-white shadow-comic;
+    padding: 4.75rem 0 4rem 5%;
+  }
+
+  .skyline {
+    position: absolute;
+    inset: 0 0 0 auto;
+    height: 100%;
+    width: 63%;
+    object-fit: cover;
+    object-position: 65% center;
+    filter: grayscale(1);
+  }
+
+  .cover h1 {
+    font-size: clamp(5rem, 9.5vw, 7.25rem);
+  }
+
+  .hello {
+    @apply absolute -top-5 -left-4 border-2 bg-white px-2 text-2xl shadow-comic-sm;
+    transform: rotate(-8deg);
+  }
+
+  .hello::after {
+    content: '';
+    position: absolute;
+    bottom: -7px;
+    right: 5px;
+    width: 12px;
+    height: 12px;
+    background: white;
+    border: solid var(--color-ink);
+    border-width: 0 2px 2px 0;
+    transform: skew(20deg) rotate(45deg);
+  }
+
+  .action {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-ink px-5 py-3 text-sm font-bold shadow-comic-sm hover:-translate-y-0.5 hover:shadow-comic active:translate-y-0.5 active:shadow-none;
+    transition:
+      translate 150ms,
+      box-shadow 150ms;
+  }
+
+  .chapter {
+    @apply mt-14 scroll-mt-6 sm:mt-18;
+  }
+
+  .chapter h2 {
+    @apply mb-7 sm:mb-9;
+  }
+
+  .chapter-number {
+    @apply bg-ink px-4 py-1 text-4xl leading-none tracking-wide text-white;
+    clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
+  }
+
+  .chapter-rule {
+    flex: 1;
+    height: 12px;
+    background:
+      linear-gradient(currentColor, currentColor) left center / calc(100% - 52px) 2px no-repeat,
+      repeating-linear-gradient(-60deg, currentColor 0 3px, transparent 3px 6px) right / 44px 100% no-repeat;
+  }
+
+  .barcode {
+    width: 64px;
+    height: 16px;
+    background: repeating-linear-gradient(
+      90deg,
+      white 0 1px,
+      transparent 1px 3px,
+      white 3px 6px,
+      transparent 6px 8px,
+      white 8px 10px,
+      transparent 10px 14px
+    );
+  }
+
+  @media (width < 1050px) {
+    .skyline {
+      width: 59%;
+      object-position: 77% center;
+      mask-image: linear-gradient(to right, transparent 12%, black 33%);
+    }
+
+    .cover-copy {
+      max-width: 44%;
+    }
+  }
+
+  @media (width < 900px) {
+    .cover {
+      padding: 3rem 6% 0;
+      display: flex;
+      flex-direction: column-reverse;
+      align-items: end;
+    }
+
+    .cover-copy {
+      max-width: none;
+      width: 100%;
+    }
+
+    .skyline {
+      position: relative;
+      width: 129%;
+      max-width: none;
+      margin: 1rem -7% 0 0;
+      height: auto;
+      mask-image: linear-gradient(transparent, black 15%);
+    }
+  }
+
+  @media (width < 700px) {
+    .masthead nav {
+      order: 1;
+      width: 100%;
+      border-top: 2px solid;
+    }
+  }
+
+  @media (width < 420px) {
+    .cover h1 {
+      font-size: 17vw;
+    }
+
+    .action {
+      @apply gap-1.5 px-3;
+    }
+
+    .masthead nav {
+      gap: 4px;
+    }
+
+    .masthead nav a {
+      @apply gap-1 text-xs;
+    }
   }
 }
